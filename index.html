@@ -3,117 +3,123 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zapwick Privacy Policy</title>
+<title>Zapwick — Privacy Policy</title>
 <style>
-  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-         max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6;
-         color: #1a1a1a; background: #fff; }
-  h1 { font-size: 1.9rem; }
-  h2 { font-size: 1.25rem; margin-top: 2rem; }
-  a { color: #1B4A8C; }
-  .updated { color: #666; font-size: 0.9rem; }
-  code { background: #f2f4f7; padding: 1px 5px; border-radius: 4px; }
+  body {
+    margin: 0 auto; max-width: 720px; padding: 40px 24px 80px;
+    background: #fff; color: #1a1a1a;
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 34px 0 10px; }
+  .updated { color: #666; font-size: 14px; margin: 0 0 28px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  a { color: #1554E0; }
+  .box {
+    background: #F4F7FC; border-left: 3px solid #1554E0;
+    padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 22px 0;
+  }
 </style>
 </head>
 <body>
-<h1>Privacy Policy for Zapwick</h1>
-<p class="updated">Last updated: July 14, 2026</p>
 
-<p>Zapwick ("the app," "we," "us") is a remote control for LG webOS smart
-TVs. This policy explains what information the app does and does not
-handle. We built Zapwick to respect you, and that includes your privacy.</p>
+<h1>Zapwick Privacy Policy</h1>
+<p class="updated">Last updated: September 7, 2026</p>
 
-<h2>The short version</h2>
-<p>Zapwick does not require an account, does not ask for your name or email,
-and does not sell your personal information. The app talks to your TV over
-your own local Wi-Fi network. The only data leaving your device goes to
-Google, to show ads (unless you purchase the ad-free upgrade) and to
-process that purchase.</p>
+<p>Zapwick ("the app," "we," "us") is a remote control for smart TVs, including
+LG webOS televisions, Sony and other Google TV / Android TV models, Vizio
+SmartCast televisions, and Roku devices. This policy explains what the app
+stores and what leaves your phone.</p>
 
-<h2>Information stored on your device</h2>
-<p>To connect to your TV, Zapwick stores the following <strong>locally on
-your phone only</strong>. This information is not transmitted to us and we
-never see it:</p>
+<div class="box">
+  <strong>The short version:</strong> Zapwick has no accounts and no servers.
+  We never receive your data. Everything the app knows about your TVs is stored
+  on your phone, and everything it sends goes directly to your own television
+  over your own Wi-Fi. The only third party involved is Google AdMob, which
+  serves ads in the free version.
+</div>
+
+<h2>What Zapwick stores on your device</h2>
+<p>All of this stays on your phone and is deleted when you uninstall the app:</p>
 <ul>
-  <li>Your TV's network address (IP), name, and — if you enter it — its MAC
-      address, used to connect and to power the TV on.</li>
-  <li>A pairing key issued by your TV during setup, so you don't have to
-      re-pair each time.</li>
-  <li>Your preferences, such as pinned favorite apps and saved TVs.</li>
-</ul>
-<p>You can clear this at any time using "Forget this TV" in the app, or by
-clearing the app's data in your phone settings.</p>
-
-<h2>Permissions the app requests, and why</h2>
-<ul>
-  <li><strong>Nearby devices / Location:</strong> Android requires the
-      nearby-devices permission (and, on older versions, location
-      permission) to scan your local Wi-Fi network for your TV. Zapwick
-      uses this <strong>only</strong> to discover your TV. The app does not
-      collect, store, or share your geographic location.</li>
-  <li><strong>Phone state (only if you turn on Call Hush):</strong> Call
-      Hush is an optional feature that pauses your TV when your phone
-      rings. To know a call is arriving, Android requires the phone-state
-      permission. Zapwick reads only <em>whether</em> a call is ringing,
-      active, or finished &mdash; it never reads, stores, or transmits phone
-      numbers, contacts, or call history. The permission is requested only
-      when you switch the feature on, and Zapwick stops listening the
-      moment you switch it off.</li>
-  <li><strong>Microphone (only if you use voice input):</strong> When you
-      tap the microphone button on the keyboard, Android's built-in speech
-      recognizer converts your speech to text. This is handled by your
-      device/Google's speech service; Zapwick does not record or store
-      audio.</li>
+  <li>Each TV's network address, name, and brand</li>
+  <li>Each TV's hardware (MAC) address, used to power it on with Wake-on-LAN</li>
+  <li>The pairing credential your TV issued when you first connected — this is
+      what lets the app reconnect without asking you again</li>
+  <li>Your preferences: pinned apps, volume limit, sleep timer, and similar
+      settings</li>
 </ul>
 
-<h2>Photo Beam</h2>
-<p>If you choose to send a photo or video to your TV, Zapwick briefly
-makes that one file available on your own local Wi-Fi network so the TV
-can open it. The file travels directly from your phone to your TV. It is
-<strong>not</strong> uploaded to us, to Google, or to any other server, and
-it never leaves your home network. Zapwick only ever shares the single
-file you pick, and stops sharing it when you beam something else or close
-the app.</p>
+<h2>What leaves your phone</h2>
+<ul>
+  <li><strong>Commands to your TV.</strong> Button presses and similar requests
+      go directly from your phone to your television across your local network.
+      They do not pass through us, because there is no "us" to pass through —
+      Zapwick has no server.</li>
+  <li><strong>Photo Beam.</strong> When you send a photo or video to your TV,
+      the app briefly serves that single file from your phone so the television
+      can fetch it. It is reachable only by devices on your own network, only
+      while the beam is active, and it shuts itself down once it stops being
+      used. The file is never uploaded anywhere.</li>
+  <li><strong>Sharing TVs with another phone.</strong> If you share your TV
+      setup — by QR code or by offering it to a nearby phone — the app sends
+      your TVs' addresses, names, hardware addresses, and brands to that phone
+      over your local network. Pairing credentials are deliberately never
+      included, so the other phone still has to pair with each TV itself.
+      Sharing happens only while you have that screen open.</li>
+</ul>
 
 <h2>Advertising</h2>
-<p>The free version of Zapwick shows ads through Google AdMob. To provide
-ads, Google may collect and process certain information, including your
-device's advertising ID and general device information. Google's handling
-of this data is governed by
-<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
-You can learn about and control ad personalization in your device settings
-under Google &rarr; Ads.</p>
-<p>Users in the European Economic Area and the UK are shown a consent
-choice before personalized ads are used, as required by law.</p>
-<p>If you purchase the ad-free upgrade, ads are removed.</p>
+<p>The free version of Zapwick shows ads through Google AdMob. To provide ads,
+Google may collect and process certain information, including your device's
+advertising ID. This is Google's collection, not ours — we never see it. You can
+review Google's practices at
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>,
+and you can reset or delete your advertising ID in your Android settings.</p>
 
-<h2>Purchases</h2>
-<p>The optional one-time "ad-free" upgrade is processed by Google Play
-Billing. Zapwick does not receive or store your payment details; Google
-handles the transaction. Google may share a record of the purchase so the
-app can confirm your upgrade.</p>
+<p>A single one-time purchase removes ads permanently. Purchases are handled
+entirely by Google Play; we never see your payment details.</p>
 
-<h2>Data we do NOT collect</h2>
+<h2>Permissions and why they are needed</h2>
 <ul>
-  <li>We do not collect your name, email, or account information.</li>
-  <li>We do not track your viewing habits or what you watch.</li>
-  <li>We do not sell personal information to anyone.</li>
+  <li><strong>Network and Wi-Fi access</strong> — to find your TV and send it
+      commands. This is the core function of the app.</li>
+  <li><strong>Nearby devices / location</strong> — Android requires this
+      permission to search the local network for televisions. Zapwick does not
+      use it to determine or record your location, and never stores it.</li>
+  <li><strong>Phone state</strong> — only if you turn on Call Hush, so the app
+      can pause the TV when a call arrives. Zapwick reads whether a call is
+      ringing; it does not read numbers, contacts, or call history.</li>
+  <li><strong>Camera</strong> — only if you scan a family-setup QR code.
+      Nothing is recorded or stored.</li>
+  <li><strong>Photos and video</strong> — only for a file you explicitly pick
+      to send to your TV with Photo Beam.</li>
 </ul>
 
-<h2>Children's privacy</h2>
-<p>Zapwick is a general-purpose utility and is not directed at children
-under 13. We do not knowingly collect personal information from children.</p>
+<h2>What we do not collect</h2>
+<p>We do not collect your name, email address, account information, contacts,
+location, or viewing history. Zapwick has no analytics and no crash reporting,
+and we have no way to identify you or your household.</p>
 
-<h2>Changes to this policy</h2>
-<p>If we update this policy, we will revise the date at the top of this
-page.</p>
+<h2>Children</h2>
+<p>Zapwick is not directed at children under 13 and does not knowingly collect
+information from them.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date above will change with it. Material changes
+will be noted in the app's release notes.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy? Contact us at:
-<a href="mailto:zapwickremote@gmail.com">zapwickremote@gmail.com</a></p>
+<p>Questions about this policy, or about anything the app does:
+<a href="mailto:zapwickremote@gmail.com">zapwickremote@gmail.com</a> — a real
+person answers.</p>
 
-<p style="margin-top:2rem; color:#666; font-size:0.9rem;">Zapwick is not
-affiliated with, endorsed by, or sponsored by LG Electronics. LG and webOS
-are trademarks of their respective owners.</p>
+<p style="margin-top:36px;color:#666;font-size:14px">
+Zapwick is not affiliated with, endorsed by, or sponsored by LG Electronics,
+Sony, Vizio, Roku, or Google. All product names are used only to describe the
+televisions Zapwick works with.
+</p>
+
 </body>
 </html>
