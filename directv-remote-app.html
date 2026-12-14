@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DirecTV remote app - what the receiver will and won't let an app do</title>
+<meta name="description" content="How to control a DirecTV receiver from a phone over Wi-Fi, why it refuses to respond until External Access is enabled, and why no app can change the volume.">
+<link rel="canonical" href="https://zapwick.github.io/directv-remote-app.html">
+<meta property="og:title" content="DirecTV remote app - what the receiver will and won't let an app do">
+<meta property="og:description" content="How to control a DirecTV receiver from a phone over Wi-Fi, why it refuses to respond until External Access is enabled, and why no app can change the volume.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="bolt">&#9889;</span> Zapwick</a>
+    <nav class="site">
+      <a href="/#brands">TVs it works with</a>
+      <a href="/#answers">Answers</a>
+    </nav>
+  </div>
+</header>
+<main><div class="wrap">
+
+<h1>DirecTV remote app: what the receiver will and won't do</h1>
+<p class="lede">There is one setting standing between a DirecTV receiver and any phone app, and nobody tells you about it.</p>
+
+<div class="answer">
+  <span class="tag">Short answer</span>
+  <p>A DirecTV receiver ships with network control <strong>switched off</strong>. Turn on <strong>Settings &rarr; Whole-Home &rarr; External Device &rarr; External Access &rarr; Allow</strong> on the receiver, and a phone can change channels, drive the menus and control playback. It cannot change the volume - no app can, and that is the receiver's design, not a missing feature.</p>
+</div>
+
+<h2>Why the app seems broken until you change that setting</h2>
+<p>With External Access off, the receiver still answers on the network - it will tell you its own name and model quite happily - but refuses every actual command with an error. That is a genuinely awkward failure, because from the outside a receiver that is switched off looks identical to one that is simply refusing.</p>
+<p>It is worth knowing this because it is almost always the explanation when a remote app "finds" your DirecTV box and then does nothing.</p>
+
+<h2>Where the setting lives</h2>
+<ol>
+  <li>Press <strong>Menu</strong> on the DirecTV remote</li>
+  <li><strong>Settings &amp; Help</strong> &rarr; <strong>Settings</strong></li>
+  <li><strong>Whole-Home</strong> &rarr; <strong>External Device</strong></li>
+  <li>Set <strong>External Access</strong> to <strong>Allow</strong></li>
+</ol>
+<p>There is no code to enter and nothing to install on the receiver. Some menus word it as "Allow External Access" with a confirmation screen after it.</p>
+
+<h2>What a phone can do with a DirecTV box</h2>
+<div class="scroll"><table>
+<tr><th>Control</th><th>Over Wi-Fi</th><th>Notes</th></tr>
+<tr><td>Change channel</td><td class="y">Yes</td><td>Direct to a channel number, or up and down</td></tr>
+<tr><td>Guide, menus, D-pad</td><td class="y">Yes</td><td>The receiver's own menu opens from the Home button</td></tr>
+<tr><td>Play, pause, rewind, fast-forward</td><td class="y">Yes</td><td>Including the 30-second skip</td></tr>
+<tr><td>Record</td><td class="y">Yes</td><td></td></tr>
+<tr><td>Power</td><td class="y">Yes</td><td>The receiver's own standby</td></tr>
+<tr><td>Volume and mute</td><td class="n">No</td><td>See below</td></tr>
+</table></div>
+
+<h2>Why there is no volume</h2>
+<p>A DirecTV receiver has no volume of its own. Its sound goes out over HDMI at a fixed level and the television does the actual volume control - which is why the volume keys on a DirecTV remote are programmed to drive <em>your TV</em>, not the box.</p>
+<p>So an app can only do the same thing: control the television the receiver is plugged into. Zapwick handles this by letting you say which TV the box feeds, after which the volume keys route there. An app that shows volume buttons on a DirecTV box and does not do that is showing you buttons that do nothing.</p>
+
+<div class="answer caveat">
+  <span class="tag">Worth knowing</span>
+  <p>This is verified on a real DirecTV <strong>HR44 Genie</strong>. Receiver models differ in what they expose, and the older ones differ more. If a control is missing in the app for your receiver, it is because that receiver did not offer it.</p>
+</div>
+
+<div class="cta-row">
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Get Zapwick on Google Play</a>
+  <p class="cta-note">Zapwick is free on Google Play. No account, no sign-in.</p>
+</div>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <span>Zapwick &middot; Hedgepost Digital LLC</span>
+    <span>
+      <a href="https://hedgepostdigital.com/zapwick-privacy.html">Privacy</a> &middot;
+      <a href="https://hedgepostdigital.com/zapwick-terms.html">Terms</a> &middot;
+      <a href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Google Play</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

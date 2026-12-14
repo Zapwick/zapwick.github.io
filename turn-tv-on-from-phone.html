@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to turn a TV on from your phone (and why it sometimes can't)</title>
+<meta name="description" content="Why a phone can switch a television off easily but struggles to switch it on, which setting each brand needs, and the one thing that must happen first.">
+<link rel="canonical" href="https://zapwick.github.io/turn-tv-on-from-phone.html">
+<meta property="og:title" content="How to turn a TV on from your phone (and why it sometimes can't)">
+<meta property="og:description" content="Why a phone can switch a television off easily but struggles to switch it on, which setting each brand needs, and the one thing that must happen first.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="bolt">&#9889;</span> Zapwick</a>
+    <nav class="site">
+      <a href="/#brands">TVs it works with</a>
+      <a href="/#answers">Answers</a>
+    </nav>
+  </div>
+</header>
+<main><div class="wrap">
+
+<h1>How to turn a TV on from your phone</h1>
+<p class="lede">Off is easy. On is a genuinely hard problem, and understanding why saves a lot of frustration.</p>
+
+<div class="answer">
+  <span class="tag">Short answer</span>
+  <p>A television that is properly off is not listening to the network, so nothing can send it a normal command. It has to be woken by a special low-level message aimed at its network hardware - and for that, the app needs the TV's hardware address, which it can only learn <strong>while the television is on</strong>. Connect once with the set awake, and the power button works from then on.</p>
+</div>
+
+<h2>Why off is easy and on is hard</h2>
+<p>When a TV is on, it holds a connection to your phone and a power command is just one more message. When it is off, the main system has shut down. What stays awake is a small piece of the network chip, listening for one very specific pattern of bytes - a "magic packet" - addressed to that chip's unique hardware address.</p>
+<p>So the app has to know that hardware address. It reads it off the television over the network, which obviously requires the television to be on at the time.</p>
+
+<div class="answer caveat">
+  <span class="tag">This is the usual complaint, and it has one cause</span>
+  <p>If you install a remote app while your TV is <em>off</em>, press power, and nothing happens - that is why. Switch the set on with its own remote once, let the app connect, and the power button will work from then on. There is no way around it: a television that is off cannot be asked for its address.</p>
+</div>
+
+<h2>The setting each brand needs</h2>
+<div class="scroll"><table>
+<tr><th>Brand</th><th>What to enable</th></tr>
+<tr><td>LG (webOS)</td><td>Settings &rarr; General &rarr; <strong>Mobile TV On</strong> (older sets: "Turn On Via Wi-Fi")</td></tr>
+<tr><td>Samsung (Tizen)</td><td>Settings &rarr; General &rarr; Network &rarr; Expert Settings &rarr; <strong>Power On with Mobile</strong></td></tr>
+<tr><td>Roku TV</td><td>Nothing, if <strong>Fast TV Start</strong> is on - the set keeps listening in standby</td></tr>
+<tr><td>Vizio SmartCast</td><td>Nothing - a SmartCast set answers in standby</td></tr>
+<tr><td>Fire TV / Apple TV</td><td>Nothing - a streaming stick never really sleeps</td></tr>
+<tr><td>Android TV / Google TV</td><td>Varies by maker; look for a wake-on-network option</td></tr>
+</table></div>
+
+<h2>Wired or wireless matters</h2>
+<p>A television has a separate hardware address for its Wi-Fi and for its Ethernet socket. If an app learns only one of them and your set is connected the other way, the power button will fail every time - the message goes to an address nothing is listening on.</p>
+<p>It is a small detail that quietly breaks the feature for anyone with a wired television, which is why Zapwick stores both addresses and wakes both. A message sent to an interface that is down simply goes unanswered, so sending two costs nothing.</p>
+
+<h2>When it still will not work</h2>
+<ul>
+  <li><strong>The TV is on a different network segment.</strong> Wake messages are broadcasts and do not cross between networks, so a phone on guest Wi-Fi cannot wake anything.</li>
+  <li><strong>The set has an "eco" or "low power standby" mode.</strong> Some televisions cut power to the network chip entirely to save a fraction of a watt. That trades the feature away.</li>
+  <li><strong>The TV has been unplugged.</strong> Nothing wakes a set with no power.</li>
+</ul>
+
+<div class="cta-row">
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Get Zapwick on Google Play</a>
+  <p class="cta-note">Zapwick is free on Google Play. No account, no sign-in.</p>
+</div>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <span>Zapwick &middot; Hedgepost Digital LLC</span>
+    <span>
+      <a href="https://hedgepostdigital.com/zapwick-privacy.html">Privacy</a> &middot;
+      <a href="https://hedgepostdigital.com/zapwick-terms.html">Terms</a> &middot;
+      <a href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Google Play</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

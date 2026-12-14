@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening Zapwick</title>
+<meta name="description" content="Hands a shared TV list to the Zapwick app.">
+<link rel="canonical" href="https://zapwick.github.io/tvs/">
+<meta property="og:title" content="Opening Zapwick">
+<meta property="og:description" content="Hands a shared TV list to the Zapwick app.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="bolt">&#9889;</span> Zapwick</a>
+    <nav class="site">
+      <a href="/#brands">TVs it works with</a>
+      <a href="/#answers">Answers</a>
+    </nav>
+  </div>
+</header>
+<main><div class="wrap">
+
+<h1>Opening Zapwick&hellip;</h1>
+<p class="lede" id="status">Handing your TV list to the app.</p>
+
+<div class="answer">
+  <span class="tag">Nothing happening?</span>
+  <p id="hint">If the app does not open in a moment, it may not be installed on this phone yet.</p>
+  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Get Zapwick on Google Play</a></p>
+</div>
+
+<p id="retry" style="display:none"><a href="#" id="again">Try opening the app again</a></p>
+
+<script>
+(function () {
+  var q = window.location.search || "";
+  var deep = "zapwick://tvs" + q;
+  var status = document.getElementById("status");
+  var retry = document.getElementById("retry");
+
+  if (!q || q.indexOf("d=") === -1) {
+    status.textContent =
+      "This link is missing its TV list. Scan the QR code again from the other phone.";
+    document.getElementById("hint").textContent =
+      "The code is in Zapwick under Settings, on the phone that already has your TVs set up.";
+    return;
+  }
+
+  function go() { window.location.href = deep; }
+  document.getElementById("again").addEventListener("click", function (e) {
+    e.preventDefault(); go();
+  });
+
+  go();
+  setTimeout(function () {
+    status.textContent = "Still here? The app may not be installed on this phone.";
+    retry.style.display = "";
+  }, 2200);
+})();
+</script>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <span>Zapwick &middot; Hedgepost Digital LLC</span>
+    <span>
+      <a href="https://hedgepostdigital.com/zapwick-privacy.html">Privacy</a> &middot;
+      <a href="https://hedgepostdigital.com/zapwick-terms.html">Terms</a> &middot;
+      <a href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Google Play</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

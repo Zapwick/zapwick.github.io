@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LG TV remote not working? Use your phone instead</title>
+<meta name="description" content="Why an LG Magic Remote stops responding, what actually fixes it, and how to control a webOS TV from an Android phone over Wi-Fi.">
+<link rel="canonical" href="https://zapwick.github.io/lg-tv-remote-not-working.html">
+<meta property="og:title" content="LG TV remote not working? Use your phone instead">
+<meta property="og:description" content="Why an LG Magic Remote stops responding, what actually fixes it, and how to control a webOS TV from an Android phone over Wi-Fi.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="bolt">&#9889;</span> Zapwick</a>
+    <nav class="site">
+      <a href="/#brands">TVs it works with</a>
+      <a href="/#answers">Answers</a>
+    </nav>
+  </div>
+</header>
+<main><div class="wrap">
+
+<h1>LG TV remote not working? Use your phone instead</h1>
+<p class="lede">Nine times out of ten the television is fine and the remote is the problem.</p>
+
+<div class="answer">
+  <span class="tag">Short answer</span>
+  <p>Try re-pairing first: point the Magic Remote at the TV and hold <strong>Back</strong> and <strong>Home</strong> together for about five seconds, until the pointer appears. If that fails, an LG webOS TV can be controlled entirely from a phone over Wi-Fi - no IR, no line of sight, and no replacement remote.</p>
+</div>
+
+<h2>Things worth trying before you buy anything</h2>
+<ol>
+  <li><strong>Re-pair the Magic Remote.</strong> Hold <strong>Back</strong> + <strong>Home</strong> for five seconds while pointing at the set. This is the fix far more often than people expect, and it costs nothing.</li>
+  <li><strong>Change the batteries, properly.</strong> A Magic Remote's motion sensor browns out while the IR power button still works - so a remote that switches the TV on but will not move the pointer usually just needs cells.</li>
+  <li><strong>Check you are not pointing at a soundbar.</strong> A bar sitting in front of the panel can sit between the remote and the receiver.</li>
+  <li><strong>Unplug the TV for sixty seconds.</strong> Not folklore: it clears the pairing state that a half-finished firmware update can leave behind.</li>
+</ol>
+
+<h2>If the remote is genuinely gone</h2>
+<p>LG televisions from 2016 onward speak a network protocol called SSAP over your Wi-Fi. That is how the official LG app works, and it is how Zapwick works. The TV shows a pairing prompt once, you accept it on screen, and after that your phone reconnects silently.</p>
+<p>Because it goes over the network rather than infrared, it does not need line of sight, it works from another room, and it is not affected by a soundbar in the way.</p>
+
+<h2>What a phone can and cannot do on an LG</h2>
+<div class="scroll"><table>
+<tr><th>Control</th><th>Over Wi-Fi</th><th>Notes</th></tr>
+<tr><td>Volume, mute, channel</td><td class="y">Yes</td><td>The TV reports its actual volume level back</td></tr>
+<tr><td>D-pad, OK, Back, Home</td><td class="y">Yes</td><td></td></tr>
+<tr><td>Launch apps</td><td class="y">Yes</td><td>Netflix, YouTube, Disney+ and whatever else is installed</td></tr>
+<tr><td>Typing</td><td class="y">Yes</td><td>Your phone keyboard, which beats the on-screen one</td></tr>
+<tr><td>Switch inputs</td><td class="y">Yes</td><td>HDMI 1-4 by name</td></tr>
+<tr><td>Switch the TV off</td><td class="y">Yes</td><td></td></tr>
+<tr><td>Switch the TV on</td><td class="m">Usually</td><td>Needs a setting on the TV - see below</td></tr>
+</table></div>
+
+<div class="answer caveat">
+  <span class="tag">The one that trips people up</span>
+  <p>Switching an LG <em>on</em> from a phone needs <strong>Settings &rarr; General &rarr; Mobile TV On</strong> (older sets call it "Turn On Via Wi-Fi") enabled while the TV is on. The phone wakes the set with a message aimed at its network hardware, and it can only learn the address for that while the TV is awake and connected at least once.</p>
+  <p>So if you install a remote app while the television is already off, the power button will not work until the set has been on and connected once. That is a limitation of how televisions sleep, not of any particular app.</p>
+</div>
+
+<h2>Does it work with the TV off the internet?</h2>
+<p>Yes. Everything happens on your own network - phone to television directly. No cloud service sits in the middle, which also means it keeps working if your broadband goes down.</p>
+
+<div class="cta-row">
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Get Zapwick on Google Play</a>
+  <p class="cta-note">Zapwick is free on Google Play. No account, no sign-in.</p>
+</div>
+
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <span>Zapwick &middot; Hedgepost Digital LLC</span>
+    <span>
+      <a href="https://hedgepostdigital.com/zapwick-privacy.html">Privacy</a> &middot;
+      <a href="https://hedgepostdigital.com/zapwick-terms.html">Terms</a> &middot;
+      <a href="https://play.google.com/store/apps/details?id=com.zapwick.remote">Google Play</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

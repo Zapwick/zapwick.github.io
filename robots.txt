@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zapwick.github.io/sitemap.xml
